@@ -1,0 +1,38 @@
+{
+  "schema": "humancentrichealth.emf-chromophore-fit/v4",
+  "slug": "cranium_skull",
+  "tissue_profile": "hydroxyapatite_cortical_bone",
+  "surface_rgba_textures_stored": 0,
+  "emf_field_kind": "0x0100",
+  "spectral_domain_nm": [
+    380.0,
+    780.0
+  ],
+  "observed_d65_reference_stats": {
+    "mean_srgb_for_jakob_uplift_only": [
+      0.6765,
+      0.6306,
+      0.5543
+    ],
+    "p10_srgb": [
+      0.3608,
+      0.2941,
+      0.2078
+    ],
+    "p90_srgb": [
+      0.8941,
+      0.8667,
+      0.8157
+    ]
+  },
+  "chromophore_volume_fractions": {
+    "oxyhemoglobin_fraction": 0.1387,
+    "deoxyhemoglobin_fraction": 0.0245,
+    "bilirubin_biliverdin_fraction": 0.0334,
+    "hydroxyapatite_mineral_fraction": 0.6082,
+    "melanin_lipofuscin_fraction": 0.1132,
+    "water_collagen_scattering_fraction": 0.3797
+  },
+  "optical_ior": 1.56,
+  "subsurface_mean_free_path_mm": 0.85
+}
